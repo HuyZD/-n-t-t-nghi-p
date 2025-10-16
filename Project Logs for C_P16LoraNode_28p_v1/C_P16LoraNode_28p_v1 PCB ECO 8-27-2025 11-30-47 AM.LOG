@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=NetC2_1 Pin=C2-1
+Removed Pin From Net: NetName=VCC Pin=C2-2
+Removed Pin From Net: NetName=NetC3_1 Pin=C3-1
+Removed Pin From Net: NetName=NetC3_2 Pin=C3-2
+Change Component Footprint: Designator=Cn2 Old Footprint=1206e New Footprint=0805
+Change Component Footprint: Designator=Cn3 Old Footprint=1206e New Footprint=0805
+Change Component Footprint: Designator=Cn23 Old Footprint=1206e New Footprint=0805
+Change Component Footprint: Designator=Cn23b Old Footprint=1206e New Footprint=0805
+Added Pin To Net: NetName=VCC Pin=C2-1
+Added Pin To Net: NetName=NetC2_1 Pin=C2-2
+Added Pin To Net: NetName=NetC3_2 Pin=C3-1
+Added Pin To Net: NetName=NetC3_1 Pin=C3-2
+Change Net Name : Old Net Name=NetC2_1 New Net Name=NetC2_2
+Change Net Name : Old Net Name=NetC3_1 New Net Name=NetC3_2
+Change Net Name : Old Net Name=NetC3_2 New Net Name=NetC3_1

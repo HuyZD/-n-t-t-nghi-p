@@ -1,0 +1,36 @@
+Removed Pin From Net: NetName=VCC Pin=Drel1-2
+Removed Pin From Net: NetName=VCC Pin=led4-1
+Removed Pin From Net: NetName=VCC Pin=Popi1-1
+Removed Pin From Net: NetName=OPTOIN1 Pin=U1-6
+Removed Pin From Net: NetName=OPTOIN2 Pin=U1-7
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=led4
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=led4
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Rl4
+Added Pin To Net: NetName=VSEN1 Pin=Drel1-2
+Added Pin To Net: NetName=OREL1 Pin=Popi1-1
+Added Pin To Net: NetName=KEYL1 Pin=Pu3-7
+Added Pin To Net: NetName=KEYL0 Pin=Pu3-8
+Added Pin To Net: NetName=KEYL0 Pin=U1-2
+Added Pin To Net: NetName=KEYL1 Pin=U1-3
+Added Pin To Net: NetName=NetPu3_1 Pin=Pu3-1
+Added Pin To Net: NetName=NetPu3_1 Pin=U1-10
+Added Net: Name=NetPu3_1
+Added Pin To Net: NetName=NetPu3_2 Pin=Pu3-2
+Added Pin To Net: NetName=NetPu3_2 Pin=U1-9
+Added Net: Name=NetPu3_2
+Added Pin To Net: NetName=NetPu3_3 Pin=Pu3-3
+Added Pin To Net: NetName=NetPu3_3 Pin=U1-7
+Added Net: Name=NetPu3_3
+Added Pin To Net: NetName=NetPu3_4 Pin=Pu3-4
+Added Pin To Net: NetName=NetPu3_4 Pin=U1-6
+Added Net: Name=NetPu3_4
+Added Pin To Net: NetName=NetPu3_5 Pin=Pu3-5
+Added Pin To Net: NetName=NetPu3_5 Pin=U1-5
+Added Net: Name=NetPu3_5
+Added Pin To Net: NetName=NetPu3_6 Pin=Pu3-6
+Added Pin To Net: NetName=NetPu3_6 Pin=U1-4
+Added Net: Name=NetPu3_6
+Added Pin To Net: NetName=RELNC1 Pin=Drel1-1
+Added Pin To Net: NetName=RELNC1 Pin=Pio1-5
+Added Pin To Net: NetName=RELNC1 Pin=Qoe1-3
+Added Net: Name=RELNC1

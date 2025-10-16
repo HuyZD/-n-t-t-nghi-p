@@ -1,0 +1,12 @@
+Added Component: Designator=Pex3(M_LC12s)
+Added Pin To Net: NetName=VCCPL Pin=Pex3-1
+Added Pin To Net: NetName=VCCPL Pin=Pex3-1
+Added Pin To Net: NetName=U1RX Pin=Pex3-2
+Added Pin To Net: NetName=U1RX Pin=Pex3-2
+Added Pin To Net: NetName=U1TX Pin=Pex3-3
+Added Pin To Net: NetName=U1TX Pin=Pex3-3
+Added Pin To Net: NetName=U1EN Pin=Pex3-4
+Added Pin To Net: NetName=U1EN Pin=Pex3-4
+Added Pin To Net: NetName=GND Pin=Pex3-6
+Added Pin To Net: NetName=GND Pin=Pex3-6
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pex3 LC12s

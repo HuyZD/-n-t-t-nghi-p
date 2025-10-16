@@ -1,0 +1,18 @@
+Protel Design System Design Rule Check
+PCB File : F:\MachAlt\P16Locbuitui\Documents\C_P16LoraNode_28p_v1\C_P16LoraNode_28p_v1.PcbDoc
+Date     : 8/27/2025
+Time     : 6:08:29 PM
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=400mil) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net POWEN2 Between Pad U1-26 (9648.819,7416.535mil) And Pad Free-9 (10600,8950mil)
+Rule Violations :1
+
+
+Violations Detected : 1
+Time Elapsed        : 00:00:00

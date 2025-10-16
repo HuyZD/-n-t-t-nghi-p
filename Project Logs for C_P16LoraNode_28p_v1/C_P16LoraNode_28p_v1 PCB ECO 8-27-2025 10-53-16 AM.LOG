@@ -1,0 +1,17 @@
+Removed Pin From Net: NetName=SWPO1 Pin=Cbst2-2
+Removed Pin From Net: NetName=SWPO1 Pin=Dnb2-2
+Removed Pin From Net: NetName=SWPO1 Pin=L13-1
+Removed Pin From Net: NetName=MWLRST Pin=Pu2-6
+Removed Pin From Net: NetName=EXTIO1 Pin=Pu2-8
+Removed Pin From Net: NetName=EXTIO1 Pin=U1-11
+Removed Pin From Net: NetName=MWLRST Pin=U1-13
+Removed Pin From Net: NetName=SWPO1 Pin=Un2-6
+Added Pin To Net: NetName=EXTIO1 Pin=Pu2-6
+Added Pin To Net: NetName=MWLRST Pin=Pu2-8
+Added Pin To Net: NetName=MWLRST Pin=U1-11
+Added Pin To Net: NetName=EXTIO1 Pin=U1-13
+Added Pin To Net: NetName=NetCbst2_2 Pin=Cbst2-2
+Added Pin To Net: NetName=NetCbst2_2 Pin=Dnb2-2
+Added Pin To Net: NetName=NetCbst2_2 Pin=L13-1
+Added Pin To Net: NetName=NetCbst2_2 Pin=Un2-6
+Added Net: Name=NetCbst2_2

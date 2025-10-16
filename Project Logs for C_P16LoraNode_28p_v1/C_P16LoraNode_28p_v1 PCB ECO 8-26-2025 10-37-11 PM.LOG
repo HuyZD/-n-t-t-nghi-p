@@ -1,0 +1,33 @@
+Added Component: Designator=Ptrx11(HDR1X8)
+Added Component: Designator=Ptrx12(HDR1X8)
+Added Pin To Net: NetName=GND Pin=Ptrx11-2
+Added Pin To Net: NetName=VCCPL Pin=Ptrx11-3
+Added Pin To Net: NetName=MWLRST Pin=Ptrx11-4
+Added Pin To Net: NetName=PGINT Pin=Ptrx11-5
+Added Pin To Net: NetName=GND Pin=Ptrx12-1
+Added Pin To Net: NetName=EXTIO1 Pin=Ptrx12-2
+Added Pin To Net: NetName=SDOBUS Pin=Ptrx12-3
+Added Pin To Net: NetName=SDIBUS Pin=Ptrx12-4
+Added Pin To Net: NetName=SCKBUS Pin=Ptrx12-5
+Added Pin To Net: NetName=GND Pin=Ptrx12-8
+Added Pin To Net: NetName=NetPtrx11_1 Pin=Ptrx11-1
+Added Pin To Net: NetName=NetPtrx11_1 Pin=Rn11-2
+Added Pin To Net: NetName=NetPtrx11_1 Pin=Utrx1-1
+Added Net: Name=NetPtrx11_1
+Added Pin To Net: NetName=NetPtrx11_6 Pin=Ptrx11-6
+Added Pin To Net: NetName=NetPtrx11_6 Pin=Utrx1-6
+Added Net: Name=NetPtrx11_6
+Added Pin To Net: NetName=NetPtrx11_7 Pin=Ptrx11-7
+Added Pin To Net: NetName=NetPtrx11_7 Pin=Utrx1-7
+Added Net: Name=NetPtrx11_7
+Added Pin To Net: NetName=NetPtrx11_8 Pin=Ptrx11-8
+Added Pin To Net: NetName=NetPtrx11_8 Pin=Utrx1-8
+Added Net: Name=NetPtrx11_8
+Added Pin To Net: NetName=NetPtrx12_6 Pin=Ptrx12-6
+Added Pin To Net: NetName=NetPtrx12_6 Pin=Utrx1-11
+Added Net: Name=NetPtrx12_6
+Added Pin To Net: NetName=NetPtrx12_7 Pin=Ptrx12-7
+Added Pin To Net: NetName=NetPtrx12_7 Pin=Utrx1-10
+Added Net: Name=NetPtrx12_7
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Ptrx11 Header 8
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Ptrx12 Header 8

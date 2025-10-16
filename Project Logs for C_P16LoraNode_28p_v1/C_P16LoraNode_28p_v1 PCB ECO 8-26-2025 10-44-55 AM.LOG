@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=LED2 Pin=Rled2-1
+Removed Pin From Net: NetName=LED4 Pin=U1-25
+Change Component Footprint: Designator=Rn11 Old Footprint=1206 New Footprint=0805c
+Change Component Footprint: Designator=Rn13 Old Footprint=1206 New Footprint=0805c
+Added Pin To Net: NetName=VCCPL Pin=Rled2-1
+Added Pin To Net: NetName=POWEN1 Pin=Rn13-1
+Added Pin To Net: NetName=POWEN1 Pin=U1-25
+Added Net: Name=POWEN1

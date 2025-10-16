@@ -1,0 +1,38 @@
+Removed Pin From Net: NetName=VO- Pin=C2-1
+Removed Pin From Net: NetName=SWPO1 Pin=L11-1
+Removed Pin From Net: NetName=VCC Pin=L11-2
+Removed Pin From Net: NetName=NetR11_2 Pin=R13-1
+Removed Pin From Net: NetName=VCC Pin=R13-2
+Removed Pin From Net: NetName=+24 Pin=Un1-1
+Removed Pin From Net: NetName=SWPO1 Pin=Un1-2
+Removed Pin From Net: NetName=VO- Pin=Un1-3
+Removed Pin From Net: NetName=VO- Pin=Un1-3
+Removed Pin From Net: NetName=NetR11_2 Pin=Un1-4
+Removed Pin From Net: NetName=VO- Pin=Un1-5
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=L11
+Change Component DesignItemId : Designator=Un1 Old DesignItemId=XL7015 New DesignItemId=AOZ1282CI
+Change Component Footprint: Designator=R11 Old Footprint=1206 New Footprint=0805c
+Change Component Footprint: Designator=R21 Old Footprint=1206 New Footprint=0805c
+Change Component Footprint: Designator=R21b Old Footprint=1206 New Footprint=0805c
+Change Component Footprint: Designator=R13 Old Footprint=1206e New Footprint=0805c
+Change Component Footprint: Designator=L1 Old Footprint=L104R New Footprint=IND_SPR06x
+Change Component Footprint: Designator=Un1 Old Footprint=to252-5L New Footprint=Sot23-6
+Change Component Comment : Designator=Un1 Old Comment=XL7015 New Comment=AOZ1282CI
+Added Component: Designator=Cbst1(1206e)
+Added Component: Designator=R14(0805c)
+Added Pin To Net: NetName=SWPO1 Pin=Cbst1-2
+Added Pin To Net: NetName=+24 Pin=R13-1
+Added Pin To Net: NetName=VO- Pin=R14-1
+Added Pin To Net: NetName=VO- Pin=Un1-2
+Added Pin To Net: NetName=NetR11_2 Pin=Un1-3
+Added Pin To Net: NetName=+24 Pin=Un1-5
+Added Pin To Net: NetName=SWPO1 Pin=Un1-6
+Added Pin To Net: NetName=NetCbst1_1 Pin=Cbst1-1
+Added Pin To Net: NetName=NetCbst1_1 Pin=Un1-1
+Added Net: Name=NetCbst1_1
+Added Pin To Net: NetName=NetR13_2 Pin=R13-2
+Added Pin To Net: NetName=NetR13_2 Pin=R14-2
+Added Pin To Net: NetName=NetR13_2 Pin=Un1-4
+Added Net: Name=NetR13_2
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cbst1 Cap
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component R14 Res1

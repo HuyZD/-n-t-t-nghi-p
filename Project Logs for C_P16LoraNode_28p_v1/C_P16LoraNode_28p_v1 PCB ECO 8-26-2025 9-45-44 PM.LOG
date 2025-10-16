@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=NetPopi2_3 Pin=Pu3-4
+Removed Pin From Net: NetName=NetPopi2_2 Pin=Pu3-5
+Removed Pin From Net: NetName=NetPopi2_1 Pin=Pu3-6
+Removed Pin From Net: NetName=NetPopi2_1 Pin=U1-4
+Removed Pin From Net: NetName=NetPopi2_2 Pin=U1-5
+Removed Pin From Net: NetName=NetPopi2_3 Pin=U1-6
+Added Pin To Net: NetName=NetPopi2_3 Pin=Pu3-1
+Added Pin To Net: NetName=NetPopi2_2 Pin=Pu3-2
+Added Pin To Net: NetName=NetPopi2_1 Pin=Pu3-3
+Added Pin To Net: NetName=LED4 Pin=Pu3-5
+Added Pin To Net: NetName=LED2 Pin=Pu3-6
+Added Pin To Net: NetName=LED2 Pin=U1-4
+Added Pin To Net: NetName=LED4 Pin=U1-5
+Added Pin To Net: NetName=NetPopi2_1 Pin=U1-7
+Added Pin To Net: NetName=NetPopi2_2 Pin=U1-9
+Added Pin To Net: NetName=NetPopi2_3 Pin=U1-10
+Added Pin To Net: NetName=NetPu3_4 Pin=Pu3-4
+Added Pin To Net: NetName=NetPu3_4 Pin=U1-6
+Added Net: Name=NetPu3_4

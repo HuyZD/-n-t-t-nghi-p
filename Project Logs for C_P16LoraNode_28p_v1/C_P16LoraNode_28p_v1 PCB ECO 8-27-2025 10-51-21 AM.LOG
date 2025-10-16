@@ -1,0 +1,66 @@
+Removed Pin From Net: NetName=VCC Pin=L13-2
+Change Component Footprint: Designator=Cbst1 Old Footprint=1206e New Footprint=0805c
+Change Component Footprint: Designator=L13 Old Footprint=IND_SPR05x New Footprint=IND_spr06xe
+Change Component Footprint: Designator=L1 Old Footprint=IND_SPR06x New Footprint=IND_SPR06xe
+Added Component: Designator=C3(0805)
+Added Component: Designator=Cbst2(0805c)
+Added Component: Designator=Cn23b(1206e)
+Added Component: Designator=Cn23(1206e)
+Added Component: Designator=Dnb2(Sma)
+Added Component: Designator=Pne1(PIN1)
+Added Component: Designator=R17(0805c)
+Added Component: Designator=R18(0805c)
+Added Component: Designator=R31(0805c)
+Added Component: Designator=R32(0805c)
+Added Component: Designator=R33(0805c)
+Added Component: Designator=Un2(Sot23-6)
+Added Pin To Net: NetName=SWPO1 Pin=Cbst2-2
+Added Pin To Net: NetName=GND Pin=Cn3-1
+Added Pin To Net: NetName=GND Pin=Cn23-1
+Added Pin To Net: NetName=GND Pin=Cn23b-1
+Added Pin To Net: NetName=GND Pin=Dnb1-1
+Added Pin To Net: NetName=GND Pin=Dnb2-1
+Added Pin To Net: NetName=SWPO1 Pin=Dnb2-2
+Added Pin To Net: NetName=GND Pin=R14-1
+Added Pin To Net: NetName=+24 Pin=R17-1
+Added Pin To Net: NetName=POWEN2 Pin=R18-1
+Added Pin To Net: NetName=GND Pin=R21-1
+Added Pin To Net: NetName=GND Pin=R21b-1
+Added Pin To Net: NetName=GND Pin=R32-1
+Added Pin To Net: NetName=GND Pin=R33-1
+Added Pin To Net: NetName=GND Pin=Un1-2
+Added Pin To Net: NetName=GND Pin=Un2-2
+Added Pin To Net: NetName=+24 Pin=Un2-5
+Added Pin To Net: NetName=SWPO1 Pin=Un2-6
+Added Pin To Net: NetName=NetC3_1 Pin=C3-1
+Added Pin To Net: NetName=NetC3_1 Pin=R31-2
+Added Pin To Net: NetName=NetC3_1 Pin=R32-2
+Added Pin To Net: NetName=NetC3_1 Pin=R33-2
+Added Pin To Net: NetName=NetC3_1 Pin=Un2-3
+Added Net: Name=NetC3_1
+Added Pin To Net: NetName=NetC3_2 Pin=C3-2
+Added Pin To Net: NetName=NetC3_2 Pin=Cn23-2
+Added Pin To Net: NetName=NetC3_2 Pin=Cn23b-2
+Added Pin To Net: NetName=NetC3_2 Pin=L13-2
+Added Pin To Net: NetName=NetC3_2 Pin=Pne1-1
+Added Pin To Net: NetName=NetC3_2 Pin=R31-1
+Added Net: Name=NetC3_2
+Added Pin To Net: NetName=NetCbst2_1 Pin=Cbst2-1
+Added Pin To Net: NetName=NetCbst2_1 Pin=Un2-1
+Added Net: Name=NetCbst2_1
+Added Pin To Net: NetName=NetR17_2 Pin=R17-2
+Added Pin To Net: NetName=NetR17_2 Pin=R18-2
+Added Pin To Net: NetName=NetR17_2 Pin=Un2-4
+Added Net: Name=NetR17_2
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component C3 Cap
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cbst2 Cap
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cn23b CAP
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cn23 CAP
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Dnb2 Diode
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pne1 Plug
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component R17 Res1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component R18 Res1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component R31 Res1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component R32 Res1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component R33 Res1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Un2 AOZ1282CI

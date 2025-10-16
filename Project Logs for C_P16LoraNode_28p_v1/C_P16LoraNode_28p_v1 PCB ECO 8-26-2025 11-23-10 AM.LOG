@@ -1,0 +1,123 @@
+Added Component: Designator=Cc1(0805)
+Added Component: Designator=Cc2(0805)
+Added Component: Designator=Jlt3(sip5)
+Added Component: Designator=Pu1(HDR1X8)
+Added Component: Designator=Pu2(HDR1X8)
+Added Component: Designator=Pu3(HDR1X8)
+Added Component: Designator=Pu4(HDR1X8)
+Added Component: Designator=Pu5(HDR1X8)
+Added Component: Designator=Pu6(HDR1X8)
+Added Component: Designator=Rm1(0805c)
+Added Component: Designator=Um1(tqfp44)
+Added Pin To Net: NetName=GND Pin=Cc1-1
+Added Pin To Net: NetName=GND Pin=Cc2-1
+Added Pin To Net: NetName=GND Pin=Jlt3-3
+Added Pin To Net: NetName=LED2 Pin=Pu1-1
+Added Pin To Net: NetName=POWEN1 Pin=Pu1-2
+Added Pin To Net: NetName=U2RXO Pin=Pu1-3
+Added Pin To Net: NetName=U2TXO Pin=Pu1-4
+Added Pin To Net: NetName=U2ENO Pin=Pu1-5
+Added Pin To Net: NetName=U1EN Pin=Pu1-6
+Added Pin To Net: NetName=VCC Pin=Pu1-7
+Added Pin To Net: NetName=GND Pin=Pu1-8
+Added Pin To Net: NetName=U1RX Pin=Pu2-1
+Added Pin To Net: NetName=U1TX Pin=Pu2-2
+Added Pin To Net: NetName=SDOBUS Pin=Pu2-3
+Added Pin To Net: NetName=SDIBUS Pin=Pu2-4
+Added Pin To Net: NetName=SCKBUS Pin=Pu2-5
+Added Pin To Net: NetName=MWLRST Pin=Pu2-6
+Added Pin To Net: NetName=PGINT Pin=Pu2-7
+Added Pin To Net: NetName=EXTIO1 Pin=Pu2-8
+Added Pin To Net: NetName=GND Pin=Um1-6
+Added Pin To Net: NetName=EXTIO1 Pin=Um1-8
+Added Pin To Net: NetName=GND Pin=Um1-16
+Added Pin To Net: NetName=GND Pin=Um1-29
+Added Pin To Net: NetName=LED2 Pin=Um1-31
+Added Pin To Net: NetName=SDOBUS Pin=Um1-34
+Added Pin To Net: NetName=SDIBUS Pin=Um1-35
+Added Pin To Net: NetName=SCKBUS Pin=Um1-36
+Added Pin To Net: NetName=GND Pin=Um1-39
+Added Pin To Net: NetName=U1RX Pin=Um1-41
+Added Pin To Net: NetName=U1TX Pin=Um1-42
+Added Pin To Net: NetName=U1EN Pin=Um1-43
+Added Pin To Net: NetName=C1RX Pin=Um1-32
+Added Net: Name=C1RX
+Added Pin To Net: NetName=C1TX Pin=Um1-33
+Added Net: Name=C1TX
+Added Pin To Net: NetName=EXTIO2 Pin=Um1-5
+Added Net: Name=EXTIO2
+Added Pin To Net: NetName=EXTIO3 Pin=Um1-4
+Added Net: Name=EXTIO3
+Added Pin To Net: NetName=EXTIO4 Pin=Um1-3
+Added Net: Name=EXTIO4
+Added Pin To Net: NetName=EXTIO5 Pin=Um1-2
+Added Net: Name=EXTIO5
+Added Pin To Net: NetName=EXTIO6 Pin=Um1-1
+Added Net: Name=EXTIO6
+Added Pin To Net: NetName=EXTIO7 Pin=Um1-13
+Added Net: Name=EXTIO7
+Added Pin To Net: NetName=EXTIO8 Pin=Um1-12
+Added Net: Name=EXTIO8
+Added Pin To Net: NetName=LED0 Pin=Um1-30
+Added Net: Name=LED0
+Added Pin To Net: NetName=LED3 Pin=Um1-44
+Added Net: Name=LED3
+Added Pin To Net: NetName=MCLR1 Pin=Jlt3-1
+Added Pin To Net: NetName=MCLR1 Pin=Rm1-2
+Added Pin To Net: NetName=MCLR1 Pin=Um1-18
+Added Net: Name=MCLR1
+Added Pin To Net: NetName=NetCc1_2 Pin=Cc1-2
+Added Pin To Net: NetName=NetCc1_2 Pin=Cc2-2
+Added Pin To Net: NetName=NetCc1_2 Pin=Um1-7
+Added Net: Name=NetCc1_2
+Added Pin To Net: NetName=OPOUT1 Pin=Um1-19
+Added Net: Name=OPOUT1
+Added Pin To Net: NetName=OPOUT2 Pin=Um1-25
+Added Net: Name=OPOUT2
+Added Pin To Net: NetName=OPOUT3 Pin=Um1-26
+Added Net: Name=OPOUT3
+Added Pin To Net: NetName=OPOUT4 Pin=Um1-27
+Added Net: Name=OPOUT4
+Added Pin To Net: NetName=OPTOIN3 Pin=Um1-22
+Added Net: Name=OPTOIN3
+Added Pin To Net: NetName=OPTOIN4 Pin=Um1-21
+Added Net: Name=OPTOIN4
+Added Pin To Net: NetName=OUT1 Pin=Um1-15
+Added Net: Name=OUT1
+Added Pin To Net: NetName=OUT2 Pin=Um1-14
+Added Net: Name=OUT2
+Added Pin To Net: NetName=OUT3 Pin=Um1-11
+Added Net: Name=OUT3
+Added Pin To Net: NetName=OUT4 Pin=Um1-10
+Added Net: Name=OUT4
+Added Pin To Net: NetName=OUT5 Pin=Um1-9
+Added Net: Name=OUT5
+Added Pin To Net: NetName=PGC1 Pin=Jlt3-5
+Added Pin To Net: NetName=PGC1 Pin=Um1-23
+Added Net: Name=PGC1
+Added Pin To Net: NetName=PGD1 Pin=Jlt3-4
+Added Pin To Net: NetName=PGD1 Pin=Um1-24
+Added Net: Name=PGD1
+Added Pin To Net: NetName=SB0 Pin=Um1-20
+Added Net: Name=SB0
+Added Pin To Net: NetName=SCL1 Pin=Um1-38
+Added Net: Name=SCL1
+Added Pin To Net: NetName=SDA1 Pin=Um1-37
+Added Net: Name=SDA1
+Added Pin To Net: NetName=V33MCU Pin=Jlt3-2
+Added Pin To Net: NetName=V33MCU Pin=Rm1-1
+Added Pin To Net: NetName=V33MCU Pin=Um1-17
+Added Pin To Net: NetName=V33MCU Pin=Um1-28
+Added Pin To Net: NetName=V33MCU Pin=Um1-40
+Added Net: Name=V33MCU
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cc1 10u16v
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cc2 10u16v
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Jlt3 CON5
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pu1 Header 8
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pu2 Header 8
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pu3 Header 8
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pu4 Header 8
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pu5 Header 8
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pu6 Header 8
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rm1 10k
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Um1 dsPIC33EPxxMC504

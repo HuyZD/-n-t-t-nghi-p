@@ -1,0 +1,31 @@
+Removed Pin From Net: NetName=PGD1 Pin=Pu4-5
+Removed Pin From Net: NetName=NetPu4_6 Pin=Um1-25
+Added Pin To Net: NetName=PGC1 Pin=Pu4-3
+Added Pin To Net: NetName=PGD1 Pin=Pu4-4
+Added Pin To Net: NetName=VCC Pin=Pu4-7
+Added Pin To Net: NetName=GND Pin=Pu4-8
+Added Pin To Net: NetName=NetPu4_6 Pin=Um1-26
+Added Pin To Net: NetName=NetPu4_1 Pin=Pu4-1
+Added Pin To Net: NetName=NetPu4_1 Pin=Um1-21
+Added Net: Name=NetPu4_1
+Added Pin To Net: NetName=NetPu4_2 Pin=Pu4-2
+Added Pin To Net: NetName=NetPu4_2 Pin=Um1-22
+Added Net: Name=NetPu4_2
+Added Pin To Net: NetName=NetPu4_5 Pin=Pu4-5
+Added Pin To Net: NetName=NetPu4_5 Pin=Um1-25
+Added Net: Name=NetPu4_5
+Added Pin To Net: NetName=NetPu6_1 Pin=Pu6-1
+Added Pin To Net: NetName=NetPu6_1 Pin=Um1-5
+Added Net: Name=NetPu6_1
+Added Pin To Net: NetName=NetPu6_2 Pin=Pu6-2
+Added Pin To Net: NetName=NetPu6_2 Pin=Um1-4
+Added Net: Name=NetPu6_2
+Added Pin To Net: NetName=NetPu6_3 Pin=Pu6-3
+Added Pin To Net: NetName=NetPu6_3 Pin=Um1-3
+Added Net: Name=NetPu6_3
+Added Pin To Net: NetName=NetPu6_4 Pin=Pu6-4
+Added Pin To Net: NetName=NetPu6_4 Pin=Um1-2
+Added Net: Name=NetPu6_4
+Added Pin To Net: NetName=NetPu6_5 Pin=Pu6-5
+Added Pin To Net: NetName=NetPu6_5 Pin=Um1-1
+Added Net: Name=NetPu6_5

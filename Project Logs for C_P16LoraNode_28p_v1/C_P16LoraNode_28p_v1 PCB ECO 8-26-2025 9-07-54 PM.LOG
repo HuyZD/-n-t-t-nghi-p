@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=SCKBUS Pin=Pex5-3
+Added Pin To Net: NetName=MWLRST Pin=Pex5-3

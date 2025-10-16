@@ -1,0 +1,37 @@
+Removed Pin From Net: NetName=V33MCU Pin=Cn25-2
+Removed Pin From Net: NetName=V33MCU Pin=Cn26-2
+Removed Pin From Net: NetName=V33MCU Pin=Cn27-2
+Removed Pin From Net: NetName=V33MCU Pin=Cn28-2
+Removed Pin From Net: NetName=V33MCU Pin=Um1-17
+Removed Pin From Net: NetName=V33MCU Pin=Um1-28
+Removed Pin From Net: NetName=V33MCU Pin=Um1-40
+Added Pin To Net: NetName=VCC Pin=Cn25-2
+Added Pin To Net: NetName=VCC Pin=Cn26-2
+Added Pin To Net: NetName=VCC Pin=Cn27-2
+Added Pin To Net: NetName=VCC Pin=Cn28-2
+Added Pin To Net: NetName=U1RX Pin=Pu5-8
+Added Pin To Net: NetName=VCC Pin=Um1-17
+Added Pin To Net: NetName=VCC Pin=Um1-28
+Added Pin To Net: NetName=VCC Pin=Um1-40
+Added Pin To Net: NetName=U1RX Pin=Um1-41
+Added Pin To Net: NetName=NetPu5_1 Pin=Pu5-1
+Added Pin To Net: NetName=NetPu5_1 Pin=Um1-32
+Added Net: Name=NetPu5_1
+Added Pin To Net: NetName=NetPu5_2 Pin=Pu5-2
+Added Pin To Net: NetName=NetPu5_2 Pin=Um1-33
+Added Net: Name=NetPu5_2
+Added Pin To Net: NetName=NetPu5_3 Pin=Pu5-3
+Added Pin To Net: NetName=NetPu5_3 Pin=Um1-34
+Added Net: Name=NetPu5_3
+Added Pin To Net: NetName=NetPu5_4 Pin=Pu5-4
+Added Pin To Net: NetName=NetPu5_4 Pin=Um1-35
+Added Net: Name=NetPu5_4
+Added Pin To Net: NetName=NetPu5_5 Pin=Pu5-5
+Added Pin To Net: NetName=NetPu5_5 Pin=Um1-36
+Added Net: Name=NetPu5_5
+Added Pin To Net: NetName=NetPu5_6 Pin=Pu5-6
+Added Pin To Net: NetName=NetPu5_6 Pin=Um1-37
+Added Net: Name=NetPu5_6
+Added Pin To Net: NetName=NetPu5_7 Pin=Pu5-7
+Added Pin To Net: NetName=NetPu5_7 Pin=Um1-38
+Added Net: Name=NetPu5_7

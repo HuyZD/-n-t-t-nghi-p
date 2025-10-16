@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=OPTOIN1 Pin=Popi1-2
+Removed Pin From Net: NetName=OPTOIN2 Pin=Popi1-3
+Removed Pin From Net: NetName=OPTOIN1 Pin=RoptoIn1-1
+Removed Pin From Net: NetName=GND Pin=RoptoIn1-2
+Removed Pin From Net: NetName=OPTOIN2 Pin=RoptoIn2-1
+Removed Pin From Net: NetName=GND Pin=RoptoIn2-2
+Change Component Footprint: Designator=Dp1 Old Footprint=1206 New Footprint=1206e
+Change Component Footprint: Designator=Dp2 Old Footprint=1206 New Footprint=1206e
+Change Component Footprint: Designator=RoptoIn1 Old Footprint=1206 New Footprint=1206e
+Change Component Footprint: Designator=RoptoIn2 Old Footprint=1206 New Footprint=1206e
+Added Pin To Net: NetName=OPTOIN2 Pin=Popi1-2
+Added Pin To Net: NetName=OPTOIN1 Pin=Popi1-3
+Added Pin To Net: NetName=GND Pin=RoptoIn1-1
+Added Pin To Net: NetName=OPTOIN1 Pin=RoptoIn1-2
+Added Pin To Net: NetName=GND Pin=RoptoIn2-1
+Added Pin To Net: NetName=OPTOIN2 Pin=RoptoIn2-2

@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=NetPu6_5 Pin=Um1-1
+Removed Pin From Net: NetName=NetPu6_4 Pin=Um1-2
+Removed Pin From Net: NetName=NetPu6_3 Pin=Um1-3
+Removed Pin From Net: NetName=NetPu6_2 Pin=Um1-4
+Added Pin To Net: NetName=U1EN Pin=Pu2-2
+Added Pin To Net: NetName=U1EN Pin=Pu6-1
+Added Pin To Net: NetName=U1EN Pin=U1-17
+Added Pin To Net: NetName=NetPu6_4 Pin=Um1-1
+Added Pin To Net: NetName=NetPu6_5 Pin=Um1-2
+Added Pin To Net: NetName=U1EN Pin=Um1-42
+Added Pin To Net: NetName=NetPu6_2 Pin=Um1-43
+Added Pin To Net: NetName=NetPu6_3 Pin=Um1-44
+Added Pin To Net: NetName=U1EN Pin=Utr2-4
+Added Pin To Net: NetName=NetPu6_6 Pin=Pu6-6
+Added Pin To Net: NetName=NetPu6_6 Pin=Um1-3
+Added Net: Name=NetPu6_6
+Added Pin To Net: NetName=NetPu6_7 Pin=Pu6-7
+Added Pin To Net: NetName=NetPu6_7 Pin=Um1-4
+Added Net: Name=NetPu6_7
+Added Pin To Net: NetName=NetPu6_8 Pin=Pu6-8
+Added Pin To Net: NetName=NetPu6_8 Pin=Um1-5
+Added Net: Name=NetPu6_8

@@ -1,0 +1,10 @@
+Added Pin To Net: NetName=PGD1 Pin=Pu4-5
+Added Pin To Net: NetName=NetPu4_6 Pin=Pu4-6
+Added Pin To Net: NetName=NetPu4_6 Pin=Um1-25
+Added Net: Name=NetPu4_6
+Added Pin To Net: NetName=NetPu4_7 Pin=Pu4-7
+Added Pin To Net: NetName=NetPu4_7 Pin=Um1-26
+Added Net: Name=NetPu4_7
+Added Pin To Net: NetName=NetPu4_8 Pin=Pu4-8
+Added Pin To Net: NetName=NetPu4_8 Pin=Um1-27
+Added Net: Name=NetPu4_8

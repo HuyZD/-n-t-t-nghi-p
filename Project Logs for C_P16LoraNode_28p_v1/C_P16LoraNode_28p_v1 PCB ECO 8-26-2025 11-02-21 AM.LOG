@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=VCC Pin=Cn5-1
+Change Component Footprint: Designator=Rn2 Old Footprint=1206 New Footprint=0805c
+Change Component Footprint: Designator=Rl5 Old Footprint=1206e New Footprint=0805c
+Change Component Footprint: Designator=Rled2 Old Footprint=1206e New Footprint=0805c
+Change Component Footprint: Designator=Rledn Old Footprint=1206e New Footprint=0805c
+Change Component Footprint: Designator=Rmclr Old Footprint=1206e New Footprint=0805c
+Change Component Footprint: Designator=Cn5 Old Footprint=c3005 New Footprint=1206e
+Added Pin To Net: NetName=VSEN1 Pin=Cn5-1

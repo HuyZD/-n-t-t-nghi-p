@@ -1,0 +1,53 @@
+Removed Pin From Net: NetName=SDOBUS Pin=Pex3-2
+Removed Pin From Net: NetName=SDOBUS Pin=Pex3-2
+Removed Pin From Net: NetName=SDIBUS Pin=Pex3-3
+Removed Pin From Net: NetName=SDIBUS Pin=Pex3-3
+Removed Pin From Net: NetName=SCKBUS Pin=Pex3-4
+Removed Pin From Net: NetName=SCKBUS Pin=Pex3-4
+Removed Pin From Net: NetName=MWLRST Pin=Pex3-5
+Removed Pin From Net: NetName=MWLRST Pin=Pex3-5
+Removed Pin From Net: NetName=SDIBUS Pin=Pex4-6
+Removed Pin From Net: NetName=SDOBUS Pin=Pex4-7
+Removed Pin From Net: NetName=PGINT Pin=Pex5-7
+Removed Pin From Net: NetName=GND Pin=Uwl1-1
+Removed Pin From Net: NetName=GND Pin=Uwl1-2
+Removed Pin From Net: NetName=VCCPL Pin=Uwl1-3
+Removed Pin From Net: NetName=MWLRST Pin=Uwl1-4
+Removed Pin From Net: NetName=PGINT Pin=Uwl1-5
+Removed Pin From Net: NetName=GND Pin=Uwl1-9
+Removed Pin From Net: NetName=SCKBUS Pin=Uwl1-12
+Removed Pin From Net: NetName=SDOBUS Pin=Uwl1-13
+Removed Pin From Net: NetName=SDIBUS Pin=Uwl1-14
+Removed Pin From Net: NetName=EXTIO1 Pin=Uwl1-15
+Removed Pin From Net: NetName=GND Pin=Uwl1-16
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Uwl1
+Change Component Footprint: Designator=Pex5 Old Footprint=HDR1X7 New Footprint=m_as32
+Added Component: Designator=Rn11(1206)
+Added Component: Designator=Utrx1(M_Ra01_smd)
+Added Pin To Net: NetName=SDIBUS Pin=Pex3-2
+Added Pin To Net: NetName=SDIBUS Pin=Pex3-2
+Added Pin To Net: NetName=SDOBUS Pin=Pex3-3
+Added Pin To Net: NetName=SDOBUS Pin=Pex3-3
+Added Pin To Net: NetName=MWLRST Pin=Pex3-4
+Added Pin To Net: NetName=MWLRST Pin=Pex3-4
+Added Pin To Net: NetName=EXTIO1 Pin=Pex3-5
+Added Pin To Net: NetName=EXTIO1 Pin=Pex3-5
+Added Pin To Net: NetName=SDOBUS Pin=Pex4-6
+Added Pin To Net: NetName=SDIBUS Pin=Pex4-7
+Added Pin To Net: NetName=EXTIO1 Pin=Pex5-7
+Added Pin To Net: NetName=GND Pin=Rn11-1
+Added Pin To Net: NetName=GND Pin=Utrx1-2
+Added Pin To Net: NetName=VCCPL Pin=Utrx1-3
+Added Pin To Net: NetName=MWLRST Pin=Utrx1-4
+Added Pin To Net: NetName=PGINT Pin=Utrx1-5
+Added Pin To Net: NetName=GND Pin=Utrx1-9
+Added Pin To Net: NetName=SCKBUS Pin=Utrx1-12
+Added Pin To Net: NetName=SDIBUS Pin=Utrx1-13
+Added Pin To Net: NetName=SDOBUS Pin=Utrx1-14
+Added Pin To Net: NetName=EXTIO1 Pin=Utrx1-15
+Added Pin To Net: NetName=GND Pin=Utrx1-16
+Added Pin To Net: NetName=NetRn11_2 Pin=Rn11-2
+Added Pin To Net: NetName=NetRn11_2 Pin=Utrx1-1
+Added Net: Name=NetRn11_2
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rn11 10k
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Utrx1 Molue SX1278

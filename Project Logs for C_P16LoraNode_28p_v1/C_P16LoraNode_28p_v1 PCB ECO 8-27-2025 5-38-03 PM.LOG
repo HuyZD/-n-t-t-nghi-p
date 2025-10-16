@@ -1,0 +1,9 @@
+Added Pin To Net: NetName=NetPopi2_1 Pin=Pu6-6
+Added Pin To Net: NetName=NetPopi2_2 Pin=Pu6-7
+Added Pin To Net: NetName=NetPopi2_3 Pin=Pu6-8
+Added Pin To Net: NetName=NetPopi2_1 Pin=Um1-3
+Added Pin To Net: NetName=NetPopi2_2 Pin=Um1-4
+Added Pin To Net: NetName=NetPopi2_3 Pin=Um1-5
+Change Net Name : Old Net Name=NetPopi2_1 New Net Name=EXP3
+Change Net Name : Old Net Name=NetPopi2_2 New Net Name=EXP2
+Change Net Name : Old Net Name=NetPopi2_3 New Net Name=EXP1

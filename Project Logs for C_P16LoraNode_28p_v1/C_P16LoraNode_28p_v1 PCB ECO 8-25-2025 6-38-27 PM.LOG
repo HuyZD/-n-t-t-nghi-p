@@ -1,0 +1,28 @@
+Added Component: Designator=Rn8(1206)
+Added Component: Designator=Rn9(0805c)
+Added Component: Designator=Rn10(0805c)
+Added Component: Designator=Rn13(1206)
+Added Component: Designator=Tn3(sot23-3)
+Added Component: Designator=Tn4(sot23-3)
+Added Pin To Net: NetName=GND Pin=Rn9-2
+Added Pin To Net: NetName=VCC Pin=Rn10-2
+Added Pin To Net: NetName=GND Pin=Tn3-2
+Added Pin To Net: NetName=VCC Pin=Tn4-2
+Added Pin To Net: NetName=VCCPL Pin=Tn4-3
+Added Pin To Net: NetName=NetRn8_2 Pin=Rn8-2
+Added Pin To Net: NetName=NetRn8_2 Pin=Rn9-1
+Added Pin To Net: NetName=NetRn8_2 Pin=Tn3-1
+Added Net: Name=NetRn8_2
+Added Pin To Net: NetName=NetRn10_1 Pin=Rn10-1
+Added Pin To Net: NetName=NetRn10_1 Pin=Rn13-2
+Added Pin To Net: NetName=NetRn10_1 Pin=Tn4-1
+Added Net: Name=NetRn10_1
+Added Pin To Net: NetName=NetRn13_1 Pin=Rn13-1
+Added Pin To Net: NetName=NetRn13_1 Pin=Tn3-3
+Added Net: Name=NetRn13_1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rn8 10k
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rn9 1k
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rn10 1k
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rn13 10k
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Tn3 c1815
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Tn4 ao3401

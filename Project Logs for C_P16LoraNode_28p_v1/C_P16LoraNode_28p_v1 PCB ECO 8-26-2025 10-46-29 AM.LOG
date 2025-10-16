@@ -1,0 +1,8 @@
+Added Component: Designator=Cn11(0805)
+Added Component: Designator=Cn12(0805)
+Added Pin To Net: NetName=VCCPL Pin=Cn11-1
+Added Pin To Net: NetName=GND Pin=Cn11-2
+Added Pin To Net: NetName=VCCPL Pin=Cn12-1
+Added Pin To Net: NetName=GND Pin=Cn12-2
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cn11 CAP
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cn12 CAP

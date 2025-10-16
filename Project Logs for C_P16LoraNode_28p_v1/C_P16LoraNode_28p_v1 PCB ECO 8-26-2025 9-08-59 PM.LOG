@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=MWLRST Pin=Pex3-4
+Removed Pin From Net: NetName=MWLRST Pin=Pex3-4
+Added Pin To Net: NetName=SCKBUS Pin=Pex3-4
+Added Pin To Net: NetName=SCKBUS Pin=Pex3-4

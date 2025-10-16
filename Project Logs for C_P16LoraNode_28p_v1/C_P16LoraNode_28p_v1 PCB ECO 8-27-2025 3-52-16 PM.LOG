@@ -1,0 +1,4 @@
+Added Component: Designator=Pnan1(PIN1)
+Added Pin To Net: NetName=NetPtrx11_1 Pin=Pnan1-1
+Change Net Name : Old Net Name=NetPtrx11_1 New Net Name=NetPnan1_1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pnan1 Plug

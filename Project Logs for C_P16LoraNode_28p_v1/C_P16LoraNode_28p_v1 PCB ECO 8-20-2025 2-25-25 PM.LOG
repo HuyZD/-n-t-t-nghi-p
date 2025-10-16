@@ -1,0 +1,45 @@
+Removed Pin From Net: NetName=RELNC2 Pin=K1-1
+Removed Pin From Net: NetName=RELNC1 Pin=K1-2
+Removed Pin From Net: NetName=VCC Pin=K1-3
+Removed Pin From Net: NetName=NetDrel1_1 Pin=K1-4
+Removed Pin From Net: NetName=OPTOIN2 Pin=Roic3-2
+Removed Pin From Net: NetName=OPTOIN1 Pin=Roic4-2
+Removed Pin From Net: NetName=NetLedI1_2 Pin=Roic5-1
+Removed Pin From Net: NetName=NetLedI2_2 Pin=Roic6-1
+Removed Pin From Net: NetName=OPTOIN2 Pin=ROpI3-2
+Removed Pin From Net: NetName=NetLedI1_2 Pin=ROpI5-1
+Removed Pin From Net: NetName=OPTOIN1 Pin=U1-11
+Removed Pin From Net: NetName=OPTOIN2 Pin=U1-12
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=K1
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Roic3
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Roic4
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Roic5
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Roic6
+Added Pin To Net: NetName=RS485B2 Pin=Ptr2-2
+Added Pin To Net: NetName=RS485A2 Pin=Ptr2-3
+Added Pin To Net: NetName=NetLedI1_2 Pin=ROpI3-1
+Added Pin To Net: NetName=OPTOIN1 Pin=ROpI3-2
+Added Pin To Net: NetName=NetLedI1_2 Pin=ROpI4-1
+Added Pin To Net: NetName=NetLedI2_2 Pin=ROpI5-1
+Added Pin To Net: NetName=OPTOIN2 Pin=ROpI5-2
+Added Pin To Net: NetName=OPTOIN2 Pin=ROpI6-2
+Added Pin To Net: NetName=OPTOIN1 Pin=U1-6
+Added Pin To Net: NetName=OPTOIN2 Pin=U1-7
+Added Pin To Net: NetName=GND Pin=Uwl1-1
+Added Pin To Net: NetName=GND Pin=Uwl1-2
+Added Pin To Net: NetName=GND Pin=Uwl1-16
+Added Pin To Net: NetName=MWLRST Pin=U1-13
+Added Pin To Net: NetName=MWLRST Pin=Uwl1-4
+Added Net: Name=MWLRST
+Added Pin To Net: NetName=PGINT Pin=U1-12
+Added Pin To Net: NetName=PGINT Pin=Uwl1-5
+Added Net: Name=PGINT
+Added Pin To Net: NetName=SCKBUS Pin=U1-14
+Added Pin To Net: NetName=SCKBUS Pin=Uwl1-12
+Added Net: Name=SCKBUS
+Added Pin To Net: NetName=SDIBUS Pin=U1-15
+Added Pin To Net: NetName=SDIBUS Pin=Uwl1-14
+Added Net: Name=SDIBUS
+Added Pin To Net: NetName=SDOBUS Pin=U1-16
+Added Pin To Net: NetName=SDOBUS Pin=Uwl1-13
+Added Net: Name=SDOBUS

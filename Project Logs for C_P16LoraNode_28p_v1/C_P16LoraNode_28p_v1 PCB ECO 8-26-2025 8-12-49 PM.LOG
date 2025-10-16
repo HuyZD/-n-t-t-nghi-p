@@ -1,0 +1,24 @@
+Removed Pin From Net: NetName=SYSOPTOIN1 Pin=Pio1-2
+Removed Pin From Net: NetName=SYSOPTOIN2 Pin=Pio1-3
+Removed Pin From Net: NetName=VSEN1 Pin=Ptr1-2
+Change Component DesignItemId : Designator=Pio1 Old DesignItemId=Header 8 New DesignItemId=Header 5
+Change Component Footprint: Designator=Ptr2 Old Footprint=giacdung0.16x3 New Footprint=giacdung3
+Change Component Footprint: Designator=Ptr1 Old Footprint=giacdung0.16x4 New Footprint=giacdung4
+Change Component Footprint: Designator=Pio1 Old Footprint=giacdung8 New Footprint=giacdung5
+Change Component Comment : Designator=Pio1 Old Comment=Header 8 New Comment=Header 5
+Added Component: Designator=Dn5(Sma)
+Added Component: Designator=Dn6(Sma)
+Added Pin To Net: NetName=VSEN1 Pin=Dn5-1
+Added Pin To Net: NetName=VSEN1 Pin=Dn6-1
+Added Pin To Net: NetName=GND Pin=Jn1-1
+Added Pin To Net: NetName=GND Pin=Pio1-1
+Added Pin To Net: NetName=SYSOPTOIN1 Pin=Pio1-3
+Added Pin To Net: NetName=SYSOPTOIN2 Pin=Pio1-4
+Added Pin To Net: NetName=NetDn5_2 Pin=Dn5-2
+Added Pin To Net: NetName=NetDn5_2 Pin=Ptr1-2
+Added Net: Name=NetDn5_2
+Added Pin To Net: NetName=NetDn6_2 Pin=Dn6-2
+Added Pin To Net: NetName=NetDn6_2 Pin=Pio1-2
+Added Net: Name=NetDn6_2
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Dn5 Diode
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Dn6 Diode

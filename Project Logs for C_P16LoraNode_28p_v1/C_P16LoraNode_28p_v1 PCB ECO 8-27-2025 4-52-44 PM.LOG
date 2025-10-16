@@ -1,0 +1,8 @@
+Added Pin To Net: NetName=KEYL0 Pin=Pu6-1
+Added Pin To Net: NetName=KEYL1 Pin=Pu6-2
+Added Pin To Net: NetName=LED2 Pin=Pu6-3
+Added Pin To Net: NetName=LED4 Pin=Pu6-4
+Added Pin To Net: NetName=LED4 Pin=Um1-1
+Added Pin To Net: NetName=KEYL0 Pin=Um1-42
+Added Pin To Net: NetName=KEYL1 Pin=Um1-43
+Added Pin To Net: NetName=LED2 Pin=Um1-44

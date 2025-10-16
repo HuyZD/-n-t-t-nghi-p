@@ -1,0 +1,48 @@
+Removed Pin From Net: NetName=GND Pin=Cn3-1
+Removed Pin From Net: NetName=VCC Pin=Cn7-1
+Removed Pin From Net: NetName=GND Pin=Cn7-2
+Removed Pin From Net: NetName=Netcn21_1 Pin=cn21-1
+Removed Pin From Net: NetName=V- Pin=cn21-2
+Removed Pin From Net: NetName=Netcn21_1 Pin=cn21b-1
+Removed Pin From Net: NetName=V- Pin=cn21b-2
+Removed Pin From Net: NetName=V- Pin=Dbv2-1
+Removed Pin From Net: NetName=GND Pin=Dnb1-1
+Removed Pin From Net: NetName=+24 Pin=Dnloc1-1
+Removed Pin From Net: NetName=Netcn21_1 Pin=Dnloc1-2
+Removed Pin From Net: NetName=V- Pin=Dnloc1-3
+Removed Pin From Net: NetName=GND Pin=Dnloc1-4
+Removed Pin From Net: NetName=V- Pin=Lj1-1
+Removed Pin From Net: NetName=GND Pin=Lj1-2
+Removed Pin From Net: NetName=GND Pin=R14-1
+Removed Pin From Net: NetName=GND Pin=R21-1
+Removed Pin From Net: NetName=GND Pin=R21b-1
+Removed Pin From Net: NetName=GND Pin=Un1-2
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Cn7
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=cn21b
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Dnloc1
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Lj1
+Change Component Footprint: Designator=cn21 Old Footprint=csip4 New Footprint=0805c
+Change Component Comment : Designator=cn21 Old Comment=CAP New Comment=104
+Added Component: Designator=Cn23(0805c)
+Added Component: Designator=Cn25(0805c)
+Added Component: Designator=Cn26(0805c)
+Added Pin To Net: NetName=GND Pin=cn21-1
+Added Pin To Net: NetName=V33MCU Pin=cn21-2
+Added Pin To Net: NetName=GND Pin=Cn23-1
+Added Pin To Net: NetName=V33MCU Pin=Cn23-2
+Added Pin To Net: NetName=GND Pin=Cn25-1
+Added Pin To Net: NetName=V33MCU Pin=Cn25-2
+Added Pin To Net: NetName=GND Pin=Cn26-1
+Added Pin To Net: NetName=V33MCU Pin=Cn26-2
+Added Pin To Net: NetName=GND Pin=Dbv2-1
+Change Net Name : Old Net Name=Netcn21_1 New Net Name=NetDbv2_2
+Added Pin To Net: NetName=VO- Pin=Cn3-1
+Added Pin To Net: NetName=VO- Pin=Dnb1-1
+Added Pin To Net: NetName=VO- Pin=R14-1
+Added Pin To Net: NetName=VO- Pin=R21-1
+Added Pin To Net: NetName=VO- Pin=R21b-1
+Added Pin To Net: NetName=VO- Pin=Un1-2
+Added Net: Name=VO-
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cn23 104
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cn25 104
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Cn26 104

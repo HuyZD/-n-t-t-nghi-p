@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=EXTIO1 Pin=Um1-8
+Removed Pin From Net: NetName=LED2 Pin=Um1-31
+Removed Pin From Net: NetName=SDOBUS Pin=Um1-34
+Removed Pin From Net: NetName=SDIBUS Pin=Um1-35
+Removed Pin From Net: NetName=SCKBUS Pin=Um1-36
+Removed Pin From Net: NetName=U1RX Pin=Um1-41
+Removed Pin From Net: NetName=U1TX Pin=Um1-42
+Removed Pin From Net: NetName=U1EN Pin=Um1-43
+Change Net Name : Old Net Name=NetCc1_2 New Net Name=VCAP

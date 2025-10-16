@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=+24 Pin=C2-2
+Added Pin To Net: NetName=NetR11_2 Pin=C2-1
+Added Pin To Net: NetName=VCC Pin=C2-2
+Change Net Name : Old Net Name=NetR11_2 New Net Name=NetC2_1

@@ -1,0 +1,8 @@
+Added Component: Designator=Rt1(0805c)
+Added Component: Designator=Rt2(0805c)
+Added Pin To Net: NetName=VCC Pin=Rt1-1
+Added Pin To Net: NetName=KEYL0 Pin=Rt1-2
+Added Pin To Net: NetName=VCC Pin=Rt2-1
+Added Pin To Net: NetName=KEYL1 Pin=Rt2-2
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rt1 Res1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rt2 Res1

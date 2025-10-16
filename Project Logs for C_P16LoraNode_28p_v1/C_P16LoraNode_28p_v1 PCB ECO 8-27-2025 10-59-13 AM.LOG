@@ -1,0 +1,10 @@
+Added Component: Designator=Ptrx13(HDR1X8)
+Added Pin To Net: NetName=GND Pin=Ptrx13-1
+Added Pin To Net: NetName=EXTIO1 Pin=Ptrx13-2
+Added Pin To Net: NetName=SDOBUS Pin=Ptrx13-3
+Added Pin To Net: NetName=SDIBUS Pin=Ptrx13-4
+Added Pin To Net: NetName=SCKBUS Pin=Ptrx13-5
+Added Pin To Net: NetName=NetPtrx12_6 Pin=Ptrx13-6
+Added Pin To Net: NetName=NetPtrx12_7 Pin=Ptrx13-7
+Added Pin To Net: NetName=GND Pin=Ptrx13-8
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Ptrx13 Header 8

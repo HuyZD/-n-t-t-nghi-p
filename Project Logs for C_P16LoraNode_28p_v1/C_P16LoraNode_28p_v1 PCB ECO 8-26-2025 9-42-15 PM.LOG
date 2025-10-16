@@ -1,0 +1,49 @@
+Removed Pin From Net: NetName=LED2 Pin=Pu1-1
+Removed Pin From Net: NetName=GND Pin=Rn9-2
+Removed Pin From Net: NetName=GND Pin=Rswb1-1
+Removed Pin From Net: NetName=KEYL0 Pin=S1-3
+Removed Pin From Net: NetName=KEYL1 Pin=S1-4
+Removed Pin From Net: NetName=KEYL0 Pin=Sb1-2
+Removed Pin From Net: NetName=KEYL0 Pin=Sb1-2
+Removed Pin From Net: NetName=KEYL1 Pin=Sb2-2
+Removed Pin From Net: NetName=KEYL1 Pin=Sb2-2
+Removed Pin From Net: NetName=GND Pin=Tn3-2
+Removed Pin From Net: NetName=LED2 Pin=U1-26
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Rn8
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Rn9
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Rswb1
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Sb1
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Sb2
+Removed Member From Class: ClassName=C_P16LoraNode_28p_v1 Member=Tn3
+Added Component: Designator=led4(led2835e)
+Added Component: Designator=Popi2(HDR1X4)
+Added Component: Designator=Rl4(0805c)
+Added Pin To Net: NetName=GND Pin=led4-2
+Added Pin To Net: NetName=GND Pin=Popi2-4
+Added Pin To Net: NetName=LED2 Pin=Rl4-1
+Added Pin To Net: NetName=GND Pin=S1-1
+Added Pin To Net: NetName=GND Pin=S1-2
+Added Pin To Net: NetName=KEYL1 Pin=S1-3
+Added Pin To Net: NetName=KEYL0 Pin=S1-4
+Added Pin To Net: NetName=Netled4_1 Pin=led4-1
+Added Pin To Net: NetName=Netled4_1 Pin=Rl4-2
+Added Net: Name=Netled4_1
+Added Pin To Net: NetName=NetPopi2_1 Pin=Popi2-1
+Added Pin To Net: NetName=NetPopi2_1 Pin=Pu3-6
+Added Pin To Net: NetName=NetPopi2_1 Pin=U1-4
+Added Net: Name=NetPopi2_1
+Added Pin To Net: NetName=NetPopi2_2 Pin=Popi2-2
+Added Pin To Net: NetName=NetPopi2_2 Pin=Pu3-5
+Added Pin To Net: NetName=NetPopi2_2 Pin=U1-5
+Added Net: Name=NetPopi2_2
+Added Pin To Net: NetName=NetPopi2_3 Pin=Popi2-3
+Added Pin To Net: NetName=NetPopi2_3 Pin=Pu3-4
+Added Pin To Net: NetName=NetPopi2_3 Pin=U1-6
+Added Net: Name=NetPopi2_3
+Added Pin To Net: NetName=POWEN2 Pin=Pu1-1
+Added Pin To Net: NetName=POWEN2 Pin=Rn2-1
+Added Pin To Net: NetName=POWEN2 Pin=U1-26
+Added Net: Name=POWEN2
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component led4 orra
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Popi2 Header 4
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rl4 471

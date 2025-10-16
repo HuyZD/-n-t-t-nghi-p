@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=MWLRST Pin=Pex5-6
+Removed Pin From Net: NetName=EXTIO1 Pin=Pex5-7
+Added Pin To Net: NetName=EXTIO1 Pin=Pex5-6
+Added Pin To Net: NetName=MWLRST Pin=Pex5-7

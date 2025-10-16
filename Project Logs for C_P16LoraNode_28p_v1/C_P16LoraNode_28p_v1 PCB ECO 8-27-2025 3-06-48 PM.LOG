@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=RS485B1 Pin=Ptr1-3
+Removed Pin From Net: NetName=RS485A1 Pin=Ptr1-4
+Removed Pin From Net: NetName=RS485B2 Pin=Ptr2-2
+Removed Pin From Net: NetName=RS485A2 Pin=Ptr2-3
+Added Pin To Net: NetName=RS485B2 Pin=Ptr1-3
+Added Pin To Net: NetName=RS485A2 Pin=Ptr1-4
+Added Pin To Net: NetName=RS485B1 Pin=Ptr2-2
+Added Pin To Net: NetName=RS485A1 Pin=Ptr2-3

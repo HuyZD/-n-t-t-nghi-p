@@ -1,0 +1,36 @@
+Removed Pin From Net: NetName=U1RX Pin=Pex3-2
+Removed Pin From Net: NetName=U1RX Pin=Pex3-2
+Removed Pin From Net: NetName=U1TX Pin=Pex3-3
+Removed Pin From Net: NetName=U1TX Pin=Pex3-3
+Removed Pin From Net: NetName=U1EN Pin=Pex3-4
+Removed Pin From Net: NetName=U1EN Pin=Pex3-4
+Added Component: Designator=Pex4(HDR2X4)
+Added Component: Designator=Pex5(HDR1X7)
+Added Pin To Net: NetName=SDOBUS Pin=Pex3-2
+Added Pin To Net: NetName=SDOBUS Pin=Pex3-2
+Added Pin To Net: NetName=SDIBUS Pin=Pex3-3
+Added Pin To Net: NetName=SDIBUS Pin=Pex3-3
+Added Pin To Net: NetName=SCKBUS Pin=Pex3-4
+Added Pin To Net: NetName=SCKBUS Pin=Pex3-4
+Added Pin To Net: NetName=MWLRST Pin=Pex3-5
+Added Pin To Net: NetName=MWLRST Pin=Pex3-5
+Added Pin To Net: NetName=GND Pin=Pex4-1
+Added Pin To Net: NetName=VCCPL Pin=Pex4-2
+Added Pin To Net: NetName=MWLRST Pin=Pex4-3
+Added Pin To Net: NetName=SCKBUS Pin=Pex4-5
+Added Pin To Net: NetName=SDIBUS Pin=Pex4-6
+Added Pin To Net: NetName=SDOBUS Pin=Pex4-7
+Added Pin To Net: NetName=PGINT Pin=Pex4-8
+Added Pin To Net: NetName=GND Pin=Pex5-1
+Added Pin To Net: NetName=VCCPL Pin=Pex5-2
+Added Pin To Net: NetName=SCKBUS Pin=Pex5-3
+Added Pin To Net: NetName=SDOBUS Pin=Pex5-4
+Added Pin To Net: NetName=SDIBUS Pin=Pex5-5
+Added Pin To Net: NetName=MWLRST Pin=Pex5-6
+Added Pin To Net: NetName=PGINT Pin=Pex5-7
+Added Pin To Net: NetName=EXTIO1 Pin=Pex4-4
+Added Pin To Net: NetName=EXTIO1 Pin=U1-11
+Added Pin To Net: NetName=EXTIO1 Pin=Uwl1-15
+Added Net: Name=EXTIO1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pex4 nRF24L01
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pex5 Lora Uart

@@ -1,0 +1,23 @@
+Removed Pin From Net: NetName=RS485A2 Pin=Utr1-6
+Removed Pin From Net: NetName=RS485B2 Pin=Utr1-7
+Added Component: Designator=Pptr1(sot23-6)
+Added Component: Designator=Rptr1(0805c)
+Added Component: Designator=Rptr2(0805c)
+Added Pin To Net: NetName=GND Pin=Pptr1-2
+Added Pin To Net: NetName=RS485B2 Pin=Pptr1-4
+Added Pin To Net: NetName=VCCPL Pin=Pptr1-5
+Added Pin To Net: NetName=RS485A2 Pin=Pptr1-6
+Added Pin To Net: NetName=RS485A2 Pin=Rptr1-1
+Added Pin To Net: NetName=RS485B2 Pin=Rptr2-1
+Added Pin To Net: NetName=GND Pin=Utr1-5
+Added Pin To Net: NetName=NetPptr1_1 Pin=Pptr1-1
+Added Pin To Net: NetName=NetPptr1_1 Pin=Rptr1-2
+Added Pin To Net: NetName=NetPptr1_1 Pin=Utr1-6
+Added Net: Name=NetPptr1_1
+Added Pin To Net: NetName=NetPptr1_3 Pin=Pptr1-3
+Added Pin To Net: NetName=NetPptr1_3 Pin=Rptr2-2
+Added Pin To Net: NetName=NetPptr1_3 Pin=Utr1-7
+Added Net: Name=NetPptr1_3
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Pptr1 Header 6
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rptr1 Res1
+Added Member To Class: ClassName=C_P16LoraNode_28p_v1 Member=Component Rptr2 Res1
